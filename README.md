@@ -1,21 +1,24 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/storm-signal-still.jpg">
-  <img src="./assets/storm-signal.gif" alt="Storm Signal. A coastal radio tower stands in the rain as lightning forks across the sky and the signal trace spikes." width="960">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/quiet-hours-still.jpg">
+  <img src="./assets/quiet-hours.gif" alt="Quiet Hours by freakinn. Snow drifts over a frozen lake and a warmly lit cabin beneath the moon." width="960">
 </picture>
 
-## A note from the station
+## From the cabin
 
 This is where I take a good “what if?” and see how far it goes.
 
-<!-- Make this yours. Add a line about yourself or link a project you want people to find. -->
+**Projects**
 
-**Intercepted signal**
-
-`... - .- -.-- / -.-. ..- .-. .. --- ..- ...`
+[Chess](https://github.com/freakinn/Chess) · [Eventora](https://github.com/freakinn/Eventora) · [Project Management](https://github.com/freakinn/Project_Management) · [Portfolio](https://github.com/freakinn/Portfolio2)
 
 <details>
-<summary>Decode the signal</summary>
+<summary>A note tucked by the window</summary>
 
 **Stay curious.**
 
 </details>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/quiet-hours-lake-still.jpg">
+  <img src="./assets/quiet-hours-lake.gif" alt="" width="960">
+</picture>
