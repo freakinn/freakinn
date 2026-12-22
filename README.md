@@ -1,16 +1,21 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/storm-signal-still.jpg">
+  <img src="./assets/storm-signal.gif" alt="Storm Signal. A coastal radio tower stands in the rain as lightning forks across the sky and the signal trace spikes." width="960">
+</picture>
 
-<!--
-**freakinn/freakinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## A note from the station
 
-Here are some ideas to get you started:
+This is where I take a good “what if?” and see how far it goes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Make this yours. Add a line about yourself or link a project you want people to find. -->
+
+**Intercepted signal**
+
+`... - .- -.-- / -.-. ..- .-. .. --- ..- ...`
+
+<details>
+<summary>Decode the signal</summary>
+
+**Stay curious.**
+
+</details>
